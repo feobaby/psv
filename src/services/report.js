@@ -1,5 +1,5 @@
 import crypto from "crypto";
-import { validateLicense } from "../validation/index.validation.js";
+import { validateLicense } from "../risk-classification/index.validation.js";
 
 function extractData(orchestratorResult) {
   let extractedData = {};
