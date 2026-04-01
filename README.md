@@ -40,4 +40,4 @@ PSV-AI is an autonomous AI agent that acts like a complaince officer and perform
 - You can go to the real license board and use a real license number of a physician.
 - For Ontario - https://www.cpso.on.ca
 - For Manitoba - https://www.cpsm.mb.ca/physicians-directory
-- Reference Article -
+- Reference Article - https://fernsology.substack.com/p/the-future-of-engineering-is-agentic
